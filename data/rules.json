@@ -1,0 +1,79 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-02-14T08:30:00Z",
+  "sampleCount": 84,
+  "rules": [
+    {
+      "id": "rule-001",
+      "category": "JBR问题",
+      "pattern": "Cannot load metal library|No MTLDevice|unable to initialize Metal",
+      "summary": "JBR Metal graphics initialization failure on macOS",
+      "errorCategory": "JBR问题",
+      "confidence": 0.95,
+      "sampleCount": 16
+    },
+    {
+      "id": "rule-002",
+      "category": "虚拟内存不足",
+      "pattern": "Native memory allocation \\(mmap\\) failed.*G1 virtual space Out of Memory Error",
+      "summary": "JVM virtual memory allocation failed",
+      "errorCategory": "虚拟内存不足",
+      "confidence": 0.92,
+      "sampleCount": 14
+    },
+    {
+      "id": "rule-003",
+      "category": "物理内存不足",
+      "pattern": "Native memory allocation \\(malloc\\) failed.*Chunk::new Out of Memory Error",
+      "summary": "Physical memory allocation failed",
+      "errorCategory": "物理内存不足",
+      "confidence": 0.90,
+      "sampleCount": 35
+    },
+    {
+      "id": "rule-004",
+      "category": "JBR问题",
+      "pattern": "NullPointerException.*VolatileImage.*backBuffers",
+      "summary": "JBR VolatileImage null pointer",
+      "errorCategory": "JBR问题",
+      "confidence": 0.88,
+      "sampleCount": 1
+    },
+    {
+      "id": "rule-005",
+      "category": "JBR硬件问题",
+      "pattern": "EXCEPTION_ACCESS_VIOLATION.*\\[jvm\\.dll|chrome_elf\\.dll",
+      "summary": "JBR crash in JVM/Chrome DLL (possible hardware issue)",
+      "errorCategory": "JBR硬件问题",
+      "confidence": 0.85,
+      "sampleCount": 12
+    },
+    {
+      "id": "rule-006",
+      "category": "内存不足",
+      "pattern": "Out of Memory Error|Native memory allocation failed",
+      "summary": "Memory allocation failure causing crash",
+      "errorCategory": "内存不足",
+      "confidence": 0.82,
+      "sampleCount": 30
+    },
+    {
+      "id": "rule-007",
+      "category": "事件上下文错误",
+      "pattern": "Event posted on wrong app context.*InputMethodEvent",
+      "summary": "AWT event context error",
+      "errorCategory": "事件上下文错误",
+      "confidence": 0.75,
+      "sampleCount": 2
+    },
+    {
+      "id": "rule-008",
+      "category": "JDK Bug",
+      "pattern": "Internal Error.*concurrentHashTable\\.inline\\.hpp",
+      "summary": "JDK internal error in hash table",
+      "errorCategory": "JDK Bug",
+      "confidence": 0.70,
+      "sampleCount": 1
+    }
+  ]
+}
